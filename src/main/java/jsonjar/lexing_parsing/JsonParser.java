@@ -99,12 +99,10 @@ public class JsonParser {
     }
 
     private void handleCloser() {
-        if (!jsonStack.isEmpty()) {
-            Json completedContext = jsonStack.pop();
+        Json completedContext = jsonStack.pop();
 
-            if (jsonStack.isEmpty()) {
-                jsonStack.push(completedContext);
-            }
+        if (jsonStack.isEmpty()) {
+            jsonStack.push(completedContext);
         }
     }
 
