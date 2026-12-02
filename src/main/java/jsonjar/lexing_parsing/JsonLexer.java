@@ -38,7 +38,7 @@ class JsonLexer {
                 char character = (char) charAsInt;
 
                 if (insideString) {
-                    handleString(character, stringContent, reader, tokens); // Handle escape characters and quotes explicitly
+                    handleString(character, tokens, reader, stringContent); // Handle escape characters and quotes explicitly
                 } else if (!isWhitespace(character)) {
                     tokeniseCharacter(character, tokens, reader); // Ignoring whitespace outside of strings, create appropriate tokens
                 }
@@ -48,7 +48,7 @@ class JsonLexer {
         return tokens;
     }
 
-    private void handleString(char character, StringBuilder stringContent, PushbackReader reader, List<Token> tokens) throws IOException {
+    private void handleString(char character, List<Token> tokens, PushbackReader reader, StringBuilder stringContent) throws IOException {
         if (escapeNext) {
             handleEscapeCharacters(character, stringContent, reader); // If backslash, determine valid escape sequence and append
             escapeNext = false;
