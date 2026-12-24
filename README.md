@@ -60,7 +60,7 @@ System.out.println(formatted);
 ```
 # How it works
 
-See [my write-up on Substack](https://louis111964.substack.com/p/i-wrote-a-json-parser) for a technical deep dive into the implementation.
+See [my write-up on Substack](https://louis303.substack.com/p/i-wrote-a-json-parser) for a technical deep dive into the implementation.
 
 - [JsonLexer](https://github.com/Lou-E-303/json-parser/blob/master/src/main/java/jsonjar/lexing_parsing/JsonLexer.java)
 - [JsonParser](https://github.com/Lou-E-303/json-parser/blob/master/src/main/java/jsonjar/lexing_parsing/JsonParser.java)
